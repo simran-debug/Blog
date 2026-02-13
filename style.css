@@ -1,0 +1,143 @@
+@media (max-width: 576px) {
+    .custom-nav {
+        position: relative;
+        /* Mobile par absolute hata dein */
+        /* background-color: white;
+        color: rgb(190, 90, 90); */
+
+        /* Taaki links dikhein */
+    }
+
+
+
+    h1 {
+        font-size: 1.8rem !important;
+        /* Heading choti kar dein */
+    }
+
+    .logo img {
+        height: 60px !important;
+        /* Logo chota kar dein */
+    }
+
+    .social-icons {
+        display: none !important;
+        /* Mobile par icons chhupa dein space bachane ke liye */
+    }
+
+}
+
+.custom-nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.border-lines {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 0;
+}
+
+.hero-container {
+    background-color: black;
+}
+
+.social-icons:hover {
+    cursor: pointer;
+}
+
+.fa-brands:hover {
+    transform: translateY(-2px);
+    transition: transform 0.3s ease-in-out;
+}
+.fa-solid:hover {
+    transform: translateY(-2px);
+    transition: transform 0.3s ease-in-out;
+}
+
+h1 {
+    font-family: "Cinzel Decorative", serif;
+    font-size: 3.5rem;
+}
+
+h3{
+     font-family: "Quicksand", sans-serif;
+}
+
+.carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+    /* Image khinchegi nahi, center mein adjust hogi */
+}
+
+.nav-link:hover {
+    /* text-decoration: underline; */
+    font-weight: bold;
+    transform: translateY(-5px);
+    transition: transform 0.3s ease-in-out;
+}
+
+.hero-container{
+    box-shadow: 0 4px 15px rgba(24, 23, 23, 0.929);
+}
+
+.custom-card {
+       
+    overflow: hidden;        
+    position: relative;
+ box-shadow: 0 4px 15px rgba(24, 23, 23, 0.929);
+
+}
+
+.custom-card:hover{
+    border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+.custom-card>p{
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+}
+
+
+
+.custom-card img {
+    width: 100%;             
+    height: 300px;         
+    object-fit: cover;       
+    display: block;          
+    border: none !important;
+}
+
+
+.card-text-overlay {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.custom-card:hover img {
+    transform: scale(1.05); /* Hover karne par halka zoom effect */
+     transition: transform 0.3s ease-in-out;
+     cursor: pointer;
+     opacity: 0.7;
+     background: rgba(0, 0, 0, 0.7);
+}
+
+.card-text-overlay>a{
+    text-decoration: none;
+}
+
+.container-about>img{
+    box-shadow: 0 4px 15px rgba(24, 23, 23, 0.929);
+}
+
+#p1{
+    font-family: "Quicksand", sans-serif;
+}
